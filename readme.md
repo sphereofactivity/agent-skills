@@ -11,5 +11,5 @@ I prioritize extensive review and learning on any agentic work following the gui
 The same logic applies to any learning topic in the computer or mathimatical fields that this repo contains skills for.
 
 ## Reference skills
-- Skills that are directly cloned with reproducible licenses
+- Skills that are directly cloned with reproducible licenses \\
 soctratic-tutor: Jane Street: https://github.com/janestreet/agent_skills
